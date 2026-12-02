@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Memory Forest Design System — All colors HSL */
+
+@layer base {
+  :root {
+    /* Forest dark theme */
+    --background: 150 18% 8%;
+    --foreground: 60 20% 88%;
+
+    --card: 150 16% 11%;
+    --card-foreground: 60 20% 88%;
+
+    --popover: 150 16% 11%;
+    --popover-foreground: 60 20% 88%;
+
+    /* Deep forest green primary */
+    --primary: 142 45% 38%;
+    --primary-foreground: 60 20% 95%;
+
+    --secondary: 150 14% 16%;
+    --secondary-foreground: 60 15% 80%;
+
+    --muted: 150 12% 14%;
+    --muted-foreground: 150 8% 55%;
+
+    /* Warm amber accent */
+    --accent: 38 80% 58%;
+    --accent-foreground: 30 40% 15%;
+
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 60 20% 95%;
+
+    --border: 150 14% 20%;
+    --input: 150 14% 16%;
+    --ring: 142 45% 38%;
+
+    --radius: 0.75rem;
+
+    /* Custom forest tokens */
+    --forest-trunk: 25 40% 22%;
+    --forest-bark: 25 35% 28%;
+    --forest-moss: 120 25% 30%;
+    /* Match MEMORY_EMOTION_PALETTE: Happy #E5B83B, Sad #568FC7, Normal #56854B, Special #B28AD9 */
+    --forest-leaf-happy: 44 77% 56%;
+    --forest-leaf-sad: 210 50% 56%;
+    --forest-leaf-special: 270 51% 70%;
+    --forest-leaf-normal: 109 28% 41%;
+    --forest-canopy: 140 30% 15%;
+    --forest-ground: 25 30% 12%;
+
+    --sidebar-background: 150 18% 10%;
+    --sidebar-foreground: 60 15% 80%;
+    --sidebar-primary: 142 45% 38%;
+    --sidebar-primary-foreground: 60 20% 95%;
+    --sidebar-accent: 150 14% 15%;
+    --sidebar-accent-foreground: 60 15% 80%;
+    --sidebar-border: 150 14% 18%;
+    --sidebar-ring: 142 45% 38%;
+
+    /* Gradients */
+    --gradient-sky: linear-gradient(180deg, hsl(220 30% 12%) 0%, hsl(180 20% 10%) 50%, hsl(150 18% 8%) 100%);
+    --gradient-panel: linear-gradient(160deg, hsl(150 16% 13%) 0%, hsl(150 14% 10%) 100%);
+    --shadow-leaf: 0 4px 20px -4px hsl(142 45% 38% / 0.4);
+    --shadow-special: 0 0 20px hsl(270 51% 70% / 0.5);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Playfair Display', serif;
+  }
+  .font-body {
+    font-family: 'Inter', sans-serif;
+  }
+  .leaf-happy {
+    background-color: hsl(var(--forest-leaf-happy));
+    box-shadow: 0 0 15px hsl(44 77% 56% / 0.6);
+  }
+  .leaf-sad {
+    background-color: hsl(var(--forest-leaf-sad));
+    filter: saturate(0.7);
+  }
+  .leaf-special {
+    background-color: hsl(var(--forest-leaf-special));
+    box-shadow: 0 0 20px hsl(270 51% 70% / 0.6);
+  }
+  .leaf-normal {
+    background-color: hsl(var(--forest-leaf-normal));
+  }
+  .bg-forest-ground {
+    background: var(--gradient-sky);
+  }
+  .bg-panel {
+    background: var(--gradient-panel);
+  }
+
+  .scrollbar-thin {
+    scrollbar-color: hsl(var(--primary) / 0.45) transparent;
+    scrollbar-width: thin;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    border: 2px solid transparent;
+    border-radius: 999px;
+    background-color: hsl(var(--primary) / 0.45);
+    background-clip: padding-box;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
