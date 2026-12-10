@@ -9,6 +9,44 @@ A personal memory journal that grows memories as leaves on a 3D tree, and shared
 - Three.js and React Three Fiber
 - Supabase Authentication, PostgreSQL, and private media storage
 
+## Application Screenshots
+
+### Landing Page
+
+Begin your journey of preserving meaningful memories.
+
+![Landing Page](doc/screenshots/landing-page.png)
+
+### Personal Memory Tree
+
+Explore personal memories through an interactive 3D tree that grows with your life experiences.
+
+![Personal Memory Tree](doc/screenshots/personal-tree.png)
+
+### Photographic Leaves and Vine Collections
+
+Visualize memories as photographic leaves and event-based vine collections.
+
+![Photographic Leaves](doc/screenshots/photographic-leaves.png)
+
+### Social Forest
+
+Explore meaningful relationships represented by individual trees within an immersive 3D forest.
+
+![Social Forest](doc/screenshots/social-forest.png)
+
+### Relationship Groves
+
+Organize friends and family members into personalized relationship categories.
+
+![Relationship Groves](doc/screenshots/relationship-groves.png)
+
+### Year in Memories
+
+Reflect on past experiences through annual memory statistics, emotional classifications and monthly activity charts.
+
+![Annual Summary](doc/screenshots/annual-summary.png)
+
 ## Local setup
 
 1. Install Node.js 20 or newer and npm.
